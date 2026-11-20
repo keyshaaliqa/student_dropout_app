@@ -1,3 +1,5 @@
+from ast import Not
+
 import streamlit as st
 import joblib
 import numpy as np
@@ -43,79 +45,86 @@ st.write(
 
 marital_status = st.number_input(
     "Marital status", 
-    min_value=0, 
+    min_value=1, 
+    max_value=6,
     value=1
 )
 
 application_mode = st.number_input(
     "Application mode", 
-    min_value=0, 
-    value=1
+    min_value=1, 
+    max_value=60,
+    value=57
 )
 
 application_order = st.number_input(
     "Application order", 
-    min_value=0, 
-    value=1
+    min_value=1, 
+    max_value=10,
+    value=9
 )
 
 course = st.number_input(
     "Course", 
-    min_value=0, 
-    value=1
+    min_value=1, 
+    max_value=10000,
+    value=9991
 )
 
 daytime_evening = st.number_input(
     "Daytime/evening attendance",
     min_value=0,
+    max_value=1,
     value=1
 )
 
 previous_qualification = st.number_input(
     "Previous qualification",
-    min_value=0,
-    value=1
+    min_value=1,
+    value=43
 )
 
 previous_qualification_grade = st.number_input(
     "Previous qualification (grade)",
     min_value=0.0,
-    value=100.0
+    max_value=200.0,
+    value=200.0
 )
 
 nationality = st.number_input(
     "Nationality",
-    min_value=0,
-    value=1
+    min_value=1,
+    value=109
 )
 
 mother_qualification = st.number_input(
     "Mother's qualification",
-    min_value=0,
-    value=1
+    min_value=1,
+    value=44
 )
 
 father_qualification = st.number_input(
     "Father's qualification",
-    min_value=0,
-    value=1
+    min_value=1,
+    value=44
 )
 
 mother_occupation = st.number_input(
     "Mother's occupation",
-    min_value=0,
-    value=1
+    min_value=1,
+    value=32
 )
 
 father_occupation = st.number_input(
     "Father's occupation",
-    min_value=0,
-    value=1
+    min_value=1,
+    value=46
 )
 
 admission_grade = st.number_input(
     "Admission grade",
     min_value=0.0,
+    max_value=200.0,
     value=100.0
 )
 
@@ -157,8 +166,8 @@ scholarship_holder = st.number_input(
 
 age = st.number_input(
     "Age at enrollment",
-    min_value=15,
-    max_value=100,
+    min_value=18,
+    max_value=70,
     value=18
 )
 
@@ -178,86 +187,91 @@ curricular_1_credited = st.number_input(
 curricular_1_enrolled = st.number_input(
     "Curricular units 1st sem (enrolled)",
     min_value=0,
-    value=1
+    value=20
 )
 
 curricular_1_evaluations = st.number_input(
     "Curricular units 1st sem (evaluations)",
     min_value=0,
-    value=1
+    value=45
 )
 
 curricular_1_approved = st.number_input(
     "Curricular units 1st sem (approved)",
     min_value=0,
-    value=1
+    value=26
 )
 
 curricular_1_grade = st.number_input(
     "Curricular units 1st sem (grade)",
     min_value=0.0,
+    max_value=200.0,
     value=100.0
 )
 
 curricular_1_without_evaluations = st.number_input(
     "Curricular units 1st sem (without evaluations)",
     min_value=0,
-    value=1
+    value=12
 )
 
 # Semester 2
 curricular_2_credited = st.number_input(
     "Curricular units 2nd sem (credited)",
     min_value=0,
-    value=1
+    value=19
 )
 
 curricular_2_enrolled = st.number_input(
     "Curricular units 2nd sem (enrolled)",
     min_value=0,
-    value=1
+    value=23
 )
 
 curricular_2_evaluations = st.number_input(
     "Curricular units 2nd sem (evaluations)",
     min_value=0,
-    value=1
+    value=33
 )
 
 curricular_2_approved = st.number_input(
     "Curricular units 2nd sem (approved)",
     min_value=0,
-    value=1
+    value=23
 )
 
 curricular_2_grade = st.number_input(
     "Curricular units 2nd sem (grade)",
     min_value=0.0,
+    max_value=200.0,
     value=100.0
 )
 
 curricular_2_without_evaluations = st.number_input(
     "Curricular units 2nd sem (without evaluations)",
     min_value=0,
-    value=1
+    value=5
 )
 
 unemployment_rate = st.number_input(
     "Unemployment rate",
     min_value=0.0,
-    value=10.0
+    max_value=100.0,
+    value=20.0
 )
 
 inflation_rate = st.number_input(
     "Inflation rate",
-    min_value=0.0,
-    value=1.0
+    min_value=-10.0,
+    max_value=10.0,
+    value=10.0
 )
 
 gdp = st.number_input(
     "GDP",
-    min_value=0.0,
-    value=1.0
+    min_value=-5.0,
+    max_value=10.0,
+    value=5.0
 )
 
 # =========================
@@ -336,4 +350,4 @@ if st.button("🔍 Prediksi", type="primary", use_container_width=True):
             st.info(f"Hasil Prediksi: {result}")
 
     except Exception as e:
-        st.error(f"Terjadi error saat melakukan prediksi: {e}")
+        st.error(f"Terjadi error saat melakukan prediksi: {e}") 
