@@ -355,7 +355,6 @@ if st.button("🔍 Prediksi", type="primary", use_container_width=True):
 # =========================
 # KETERANGAN APLIKASI
 # =========================
-
 st.info("Keterangan: Aplikasi ini menggunakan model machine learning untuk memprediksi apakah seorang mahasiswa akan Dropout atau Graduate berdasarkan data yang dimasukkan.")
 st.write(
     "Marital status: 1=Single, 2=Married, 3=Divorced, 4=Widowed, 5=Separated, 6=Other"
