@@ -351,3 +351,43 @@ if st.button("🔍 Prediksi", type="primary", use_container_width=True):
 
     except Exception as e:
         st.error(f"Terjadi error saat melakukan prediksi: {e}") 
+
+st.subtitle("Keterangan: Aplikasi ini menggunakan model machine learning untuk memprediksi apakah seorang mahasiswa akan Dropout atau Graduate berdasarkan data yang dimasukkan.")
+st.write(
+    "Marital status: 1=Single, 2=Married, 3=Divorced, 4=Widowed, 5=Separated, 6=Other"
+    "Application mode: 1=Full-time, 2=Part-time, 3=Distance learning, 4=Other"
+    "Application order: Urutan aplikasi mahasiswa (1-10)"
+    "Course: Kode program studi mahasiswa"
+    "Daytime/evening attendance: 0=Evening, 1=Daytime"
+    "Previous qualification: Kode kualifikasi sebelumnya"
+    "Previous qualification (grade): Nilai kualifikasi sebelumnya (0-200)"
+    "Nationality: Kode kewarganegaraan mahasiswa"
+    "Mother's qualification: Kode kualifikasi ibu"
+    "Father's qualification: Kode kualifikasi ayah"
+    "Mother's occupation: Kode pekerjaan ibu"
+    "Father's occupation: Kode pekerjaan ayah"
+    "Admission grade: Nilai penerimaan mahasiswa (0-200)"
+    "Displaced: 0=No, 1=Yes"
+    "Educational special needs: 0=No, 1=Yes"
+    "Debtor: 0=No, 1=Yes"
+    "Tuition fees up to date: 0=No, 1=Yes"
+    "Gender: 0=Female, 1=Male"
+    "Scholarship holder: 0=No, 1=Yes"
+    "Age at enrollment: Usia mahasiswa saat mendaftar (18-70)"
+    "International: 0=No, 1=Yes"
+    "Curricular units 1st sem (credited): Jumlah mata kuliah yang diakui pada semester 1"
+    "Curricular units 1st sem (enrolled): Jumlah mata kuliah yang diambil pada semester 1"
+    "Curricular units 1st sem (evaluations): Jumlah mata kuliah yang dievaluasi pada semester 1"
+    "Curricular units 1st sem (approved): Jumlah mata kuliah yang disetujui pada semester 1"
+    "Curricular units 1st sem (grade): Nilai rata-rata mata kuliah pada semester 1 (0-200)"
+    "Curricular units 1st sem (without evaluations): Jumlah mata kuliah tanpa evaluasi pada semester 1"
+    "Curricular units 2nd sem (credited): Jumlah mata kuliah yang diakui pada semester 2"
+    "Curricular units 2nd sem (enrolled): Jumlah mata kuliah yang diambil pada semester 2"
+    "Curricular units 2nd sem (evaluations): Jumlah mata kuliah yang dievaluasi pada semester 2"
+    "Curricular units 2nd sem (approved): Jumlah mata kuliah yang disetujui pada semester 2"
+    "Curricular units 2nd sem (grade): Nilai rata-rata mata kuliah pada semester 2 (0-200)"
+    "Curricular units 2nd sem (without evaluations): Jumlah mata kuliah tanpa evaluasi pada semester 2"
+    "Unemployment rate: Tingkat pengangguran di negara mahasiswa (%)"
+    "Inflation rate: Tingkat inflasi di negara mahasiswa (%)"
+    "GDP: Pertumbuhan Produk Domestik Bruto di negara mahasiswa (%)"
+)
